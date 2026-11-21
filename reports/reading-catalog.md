@@ -1,8 +1,8 @@
 # Reading Catalog
 
-153 readings, 140 distinct books.
+155 readings, 142 distinct books.
 
-## 2026 — 21 readings
+## 2026 — 23 readings
 
 - Jim Gatheral. *The Volatility Surface*. (bk-0029)
 - M. Capiński and T. Zastawniak. *Credit Risk*. (bk-0102)
@@ -25,6 +25,8 @@
 - Domingo Tavella and Curt Randall. *Pricing Financial Instruments: The Finite Difference Method*. (bk-0138)
 - Manuel Ammann. *Credit Risk Valuation: Methods, Models, and Applications*. (bk-0139)
 - Wojbor A. Woyczyński. *Diffusion Processes, Jump Processes, and Stochastic Differential Equations*. (bk-0140)
+- Tullio Ceccherini-Silberstein, Fabio Scarabotti and Filippo Tolli. *Harmonic Analysis on Finite Groups: Representation Theory, Gelfand Pairs and Markov Chains*. (bk-0141)
+- Gennady A. Medvedev. *Yield Curves and Forward Curves for Diffusion Models of Short Rates*. (bk-0142)
 
 ## 2025 — 33 readings
 
