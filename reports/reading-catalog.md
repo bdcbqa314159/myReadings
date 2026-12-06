@@ -1,8 +1,8 @@
 # Reading Catalog
 
-155 readings, 142 distinct books.
+157 readings, 144 distinct books.
 
-## 2026 — 23 readings
+## 2026 — 25 readings
 
 - Jim Gatheral. *The Volatility Surface*. (bk-0029)
 - M. Capiński and T. Zastawniak. *Credit Risk*. (bk-0102)
@@ -27,6 +27,8 @@
 - Wojbor A. Woyczyński. *Diffusion Processes, Jump Processes, and Stochastic Differential Equations*. (bk-0140)
 - Tullio Ceccherini-Silberstein, Fabio Scarabotti and Filippo Tolli. *Harmonic Analysis on Finite Groups: Representation Theory, Gelfand Pairs and Markov Chains*. (bk-0141)
 - Gennady A. Medvedev. *Yield Curves and Forward Curves for Diffusion Models of Short Rates*. (bk-0142)
+- James Clear. *Atomic Habits: Tiny Changes, Remarkable Results*. (bk-0143)
+- Carlo Rovelli. *On the Equality of All Things: Physics and Philosophy*. (bk-0144)
 
 ## 2025 — 33 readings
 
