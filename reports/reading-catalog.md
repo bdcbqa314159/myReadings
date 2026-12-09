@@ -1,8 +1,8 @@
 # Reading Catalog
 
-157 readings, 144 distinct books.
+158 readings, 145 distinct books.
 
-## 2026 — 25 readings
+## 2026 — 26 readings
 
 - Jim Gatheral. *The Volatility Surface*. (bk-0029)
 - M. Capiński and T. Zastawniak. *Credit Risk*. (bk-0102)
@@ -29,6 +29,7 @@
 - Gennady A. Medvedev. *Yield Curves and Forward Curves for Diffusion Models of Short Rates*. (bk-0142)
 - James Clear. *Atomic Habits: Tiny Changes, Remarkable Results*. (bk-0143)
 - Carlo Rovelli. *On the Equality of All Things: Physics and Philosophy*. (bk-0144)
+- Fyodor Dostoyevsky. *White Nights*. (bk-0145)
 
 ## 2025 — 33 readings
 
