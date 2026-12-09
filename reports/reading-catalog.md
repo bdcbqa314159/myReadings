@@ -1,8 +1,8 @@
 # Reading Catalog
 
-150 readings, 137 distinct books.
+158 readings, 145 distinct books.
 
-## 2026 — 18 readings
+## 2026 — 26 readings
 
 - Jim Gatheral. *The Volatility Surface*. (bk-0029)
 - M. Capiński and T. Zastawniak. *Credit Risk*. (bk-0102)
@@ -22,6 +22,14 @@
 - Wim Schoutens. *Lévy Processes in Finance: Pricing Financial Derivatives*. (bk-0135)
 - Carlo Rovelli. *There Are Places in the World Where Rules Are Less Important Than Kindness*. (bk-0136)
 - Patrick Radden Keefe. *London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth*. (bk-0137)
+- Domingo Tavella and Curt Randall. *Pricing Financial Instruments: The Finite Difference Method*. (bk-0138)
+- Manuel Ammann. *Credit Risk Valuation: Methods, Models, and Applications*. (bk-0139)
+- Wojbor A. Woyczyński. *Diffusion Processes, Jump Processes, and Stochastic Differential Equations*. (bk-0140)
+- Tullio Ceccherini-Silberstein, Fabio Scarabotti and Filippo Tolli. *Harmonic Analysis on Finite Groups: Representation Theory, Gelfand Pairs and Markov Chains*. (bk-0141)
+- Gennady A. Medvedev. *Yield Curves and Forward Curves for Diffusion Models of Short Rates*. (bk-0142)
+- James Clear. *Atomic Habits: Tiny Changes, Remarkable Results*. (bk-0143)
+- Carlo Rovelli. *On the Equality of All Things: Physics and Philosophy*. (bk-0144)
+- Fyodor Dostoyevsky. *White Nights*. (bk-0145)
 
 ## 2025 — 33 readings
 
