@@ -1,8 +1,8 @@
 # Reading Catalog
 
-159 readings, 146 distinct books.
+160 readings, 147 distinct books.
 
-## 2026 — 27 readings
+## 2026 — 28 readings
 
 - Jim Gatheral. *The Volatility Surface*. (bk-0029)
 - M. Capiński and T. Zastawniak. *Credit Risk*. (bk-0102)
@@ -31,6 +31,7 @@
 - Carlo Rovelli. *On the Equality of All Things: Physics and Philosophy*. (bk-0144)
 - Fyodor Dostoyevsky. *White Nights*. (bk-0145)
 - Carlo Rovelli. *85 Seconds to Midnight: A Physicist's Argument Against Rearmament*. (bk-0146)
+- *Monsters in the Archives: My Year of Fear with Stephen King*. (bk-0147)
 
 ## 2025 — 33 readings
 
