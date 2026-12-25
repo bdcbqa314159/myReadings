@@ -31,7 +31,7 @@
 - Carlo Rovelli. *On the Equality of All Things: Physics and Philosophy*. (bk-0144)
 - Fyodor Dostoyevsky. *White Nights*. (bk-0145)
 - Carlo Rovelli. *85 Seconds to Midnight: A Physicist's Argument Against Rearmament*. (bk-0146)
-- *Monsters in the Archives: My Year of Fear with Stephen King*. (bk-0147)
+- Caroline Bicks. *Monsters in the Archives: My Year of Fear with Stephen King*. (bk-0147)
 
 ## 2025 — 33 readings
 
