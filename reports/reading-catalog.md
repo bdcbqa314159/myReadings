@@ -1,8 +1,8 @@
 # Reading Catalog
 
-160 readings, 147 distinct books.
+161 readings, 148 distinct books.
 
-## 2026 — 28 readings
+## 2026 — 29 readings
 
 - Jim Gatheral. *The Volatility Surface*. (bk-0029)
 - M. Capiński and T. Zastawniak. *Credit Risk*. (bk-0102)
@@ -32,6 +32,7 @@
 - Fyodor Dostoyevsky. *White Nights*. (bk-0145)
 - Carlo Rovelli. *85 Seconds to Midnight: A Physicist's Argument Against Rearmament*. (bk-0146)
 - Caroline Bicks. *Monsters in the Archives: My Year of Fear with Stephen King*. (bk-0147)
+- Raúl Deustua. *Sueño de ciegos: obra reunida*. ed. Ana María Gazzolo. (bk-0148)
 
 ## 2025 — 33 readings
 
